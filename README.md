@@ -7,7 +7,7 @@ Ingeniería en Sistemas Computacionales
 **Alumno:** Juan Ramón Romero Adrián  
 **No. de control:** 23170321
 
-Prácticas realizadas en clase durante la Unidad 4, escritas en ensamblador x86 (MASM/JWasm) con la biblioteca **Irvine32**.
+Prácticas realizadas en clase durante la Unidad 4.
 
 ## Estructura del repositorio
 ```
