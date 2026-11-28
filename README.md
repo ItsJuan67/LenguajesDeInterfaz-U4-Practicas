@@ -1,10 +1,10 @@
 # Lenguajes de Interfaz — Unidad 4: Prácticas
 
-**Instituto Tecnológico de Culiacán (TecNM)** 
-Ingeniería en Sistemas Computacionales
-**Materia:** Lenguajes de Interfaz 
-**Docente:** Dr. José Luis Medina Jiménez
-**Alumno:** Juan Ramón Romero Adrián
+**Instituto Tecnológico de Culiacán (TecNM)**  
+Ingeniería en Sistemas Computacionales  
+**Materia:** Lenguajes de Interfaz  
+**Docente:** Dr. José Luis Medina Jiménez  
+**Alumno:** Juan Ramón Romero Adrián  
 **No. de control:** 23170321
 
 Prácticas realizadas en clase durante la Unidad 4, escritas en ensamblador x86 (MASM/JWasm) con la biblioteca **Irvine32**.
