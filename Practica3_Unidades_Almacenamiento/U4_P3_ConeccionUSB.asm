@@ -1,7 +1,7 @@
 INCLUDE Irvine32.inc
 INCLUDELIB kernel32.lib
 
-GetLogicalDrives PROTO STDCALL          ; API de Windows: devuelve un bitmask de unidades
+GetLogicalDrives PROTO STDCALL
 
 .data
 titulo      BYTE "UNIDADES DISPONIBLES", 0
