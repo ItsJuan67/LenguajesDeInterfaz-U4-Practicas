@@ -1,12 +1,15 @@
 INCLUDE Irvine32.inc
 
 .data
+
 	aviso        BYTE "Presione una tecla para avanzar. ", 0   ; mensaje de aviso
 	textoInicial BYTE "ABCD", 0                                ; texto original
 	remplazo     BYTE "XY", 0                                  ; texto que va encima de "CD"
 
 .code
+
 main PROC
+
 	; Manipulacion de color de consola y texto
 	mov  eax, yellow + (blue*16)        ; letra amarilla, fondo azul
 	call SetTextColor                   ; aplica el color
@@ -39,5 +42,7 @@ main PROC
 	call SetTextColor
 
 	exit                                ; fin del programa
+
 main ENDP
+
 END main
