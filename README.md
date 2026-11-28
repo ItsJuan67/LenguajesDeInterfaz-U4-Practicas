@@ -47,6 +47,3 @@ Archivo: `Practica3_Unidades_Almacenamiento/U4_P3_ConeccionUSB.asm`
 - El usuario conecta o retira una USB y presiona una tecla para volver a consultar, así se ve aparecer o desaparecer la nueva unidad. `ESC` termina el programa.
 - Si la API devuelve 0, muestra un mensaje de error.
 
-## Compilación
-
-Ensamblado con JWasm y enlazado con JWlink contra `Irvine32.lib`, `Kernel32.lib` y `User32.lib` (formato Windows PE, 32 bits).
