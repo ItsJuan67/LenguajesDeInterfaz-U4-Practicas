@@ -9,7 +9,6 @@
 Prácticas realizadas en clase durante la Unidad 4, escritas en ensamblador x86 (MASM/JWasm) con la biblioteca **Irvine32**.
 
 ## Estructura del repositorio
-
 ```
 .
 ├── Practica1_Cursor_Colores/
